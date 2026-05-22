@@ -1,0 +1,35 @@
+{
+  "name": "system-monitor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "sqlite3": "^6.0.1",
+    "systeminformation": "^5.31.6"
+  },
+  "devDependencies": {
+    "electron": "^42.2.0",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.system.monitor",
+    "productName": "System Monitor",
+    "files": [
+  "**/*"
+],
+    "win": {
+      "target": "nsis"
+    }
+  }
+  
+}
