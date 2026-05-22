@@ -35,5 +35,39 @@ Real-time desktop system monitoring software built using Node.js, Electron, Sock
 
 ### Clone Repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+
+## Install Dependencies
+- npm install
+## Run Application
+- npm start
+## Build Executable Installer
+- npm run build
+
+## Generated installer will be available inside:
+
+dist/
+Download Executable Software
+
+Executable Windows installer (.exe):
+
+GOOGLE_DRIVE_LINK: https://drive.google.com/drive/folders/18Sne9tGWqshUwiWcYulmQG2VJbIu8djU?usp=sharing
+
+system-monitor/
+│
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── server.js
+├── database.js
+├── main.js
+├── package.json
+├── README.md
+├── .gitignore
+│
+└── dist/
+
+Author: Suresh Sethi
+
+Open Source: This project is open source and available for educational and learning purposes.
